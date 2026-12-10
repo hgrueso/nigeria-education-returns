@@ -1,0 +1,97 @@
+region,sample,group,variable,estimate,se,n_unweighted
+National,All women 18-64,Married <15,ever_school,21.13104035596862,1.4538898138944625,1593
+National,All women 18-64,Married 15-17,ever_school,38.57032721221164,0.9632086965397443,6769
+National,All women 18-64,Married 18+,ever_school,76.46844649414409,0.5963429046348154,12669
+National,All women 18-64,Never married,ever_school,95.34208143078618,0.5248193308596032,5419
+National,All women 18-64,Married <15,primary_comp,16.37616640857607,1.3336212169548294,1593
+National,All women 18-64,Married 15-17,primary_comp,32.13247629575081,0.9336380083648449,6769
+National,All women 18-64,Married 18+,primary_comp,70.25604043056781,0.6633096749113347,12669
+National,All women 18-64,Never married,primary_comp,93.58969301688587,0.5938560038316856,5419
+National,All women 18-64,Married <15,jss_comp,5.966678274230718,0.7755063765840553,1593
+National,All women 18-64,Married 15-17,jss_comp,15.716540373119937,0.7042076640717841,6769
+National,All women 18-64,Married 18+,jss_comp,51.341901549637434,0.7678339833455415,12669
+National,All women 18-64,Never married,jss_comp,86.21964605940963,0.7611818462153923,5419
+National,All women 18-64,Married <15,sss_comp,3.2602266690276855,0.5927387708310843,1593
+National,All women 18-64,Married 15-17,sss_comp,10.378492778169289,0.5671154863725615,6769
+National,All women 18-64,Married 18+,sss_comp,43.16205768516595,0.797453382351727,12669
+National,All women 18-64,Never married,sss_comp,70.7959137380229,0.9556642962821577,5419
+National,All women 18-64,Married <15,tertiary,0.8390431548216356,0.2581872575030997,1593
+National,All women 18-64,Married 15-17,tertiary,1.7995025994946112,0.2145699100767204,6769
+National,All women 18-64,Married 18+,tertiary,15.333176666881318,0.6355984200570143,12669
+National,All women 18-64,Never married,tertiary,24.04225202947284,0.9679888266735959,5419
+National,All women 18-64,Married <15,formal_grades,1.463056145363837,0.1135470732109996,1593
+National,All women 18-64,Married 15-17,formal_grades,3.053342466559523,0.09007700070220188,6769
+National,All women 18-64,Married 18+,formal_grades,7.9247873420344375,0.09295377484588359,12669
+National,All women 18-64,Never married,formal_grades,11.480567677809256,0.09280464348245078,5419
+National,Wage earners,Married <15,ever_school,47.163775229777386,10.22213225726241,44
+National,Wage earners,Married 15-17,ever_school,67.76062826386895,3.7982606772529737,235
+National,Wage earners,Married 18+,ever_school,95.02661326243597,0.63678103507695,1543
+National,Wage earners,Never married,ever_school,98.59175273050153,0.46282644891469477,565
+National,Wage earners,Married <15,primary_comp,41.81268204601724,10.171967570228237,44
+National,Wage earners,Married 15-17,primary_comp,61.67204219713561,3.785751016589827,235
+National,Wage earners,Married 18+,primary_comp,92.46455244495517,0.8101988266154961,1543
+National,Wage earners,Never married,primary_comp,98.11820946828469,0.5274864757140093,565
+National,Wage earners,Married <15,jss_comp,30.290785001350407,10.097256988555692,44
+National,Wage earners,Married 15-17,jss_comp,46.8034029260632,4.031945800597418,235
+National,Wage earners,Married 18+,jss_comp,81.97919081052318,1.417182885237447,1543
+National,Wage earners,Never married,jss_comp,92.94833594310036,1.2349202486312891,565
+National,Wage earners,Married <15,sss_comp,30.290785001350407,10.097256988555692,44
+National,Wage earners,Married 15-17,sss_comp,42.478992815682396,4.051477352054138,235
+National,Wage earners,Married 18+,sss_comp,77.79525288823275,1.5270324750152375,1543
+National,Wage earners,Never married,sss_comp,87.5649792118502,1.652611600622027,565
+National,Wage earners,Married <15,tertiary,13.23995912368959,5.428495998037519,44
+National,Wage earners,Married 15-17,tertiary,25.50901824155851,3.767928525889537,235
+National,Wage earners,Married 18+,tertiary,54.06982615113104,2.0392188961989914,1543
+National,Wage earners,Never married,tertiary,40.78633920662153,2.9358721769300997,565
+National,Wage earners,Married <15,formal_grades,4.864262349674453,1.2848777280946833,44
+National,Wage earners,Married 15-17,formal_grades,7.472133400301356,0.5036869611216276,235
+National,Wage earners,Married 18+,formal_grades,12.508896703694315,0.17285229043636238,1543
+National,Wage earners,Never married,formal_grades,13.00560877354832,0.17095307897967715,565
+Northern Nigeria,All women 18-64,Married <15,ever_school,19.59497130427125,1.4476877043430512,1557
+Northern Nigeria,All women 18-64,Married 15-17,ever_school,29.9213375366118,0.9900512229923,5898
+Northern Nigeria,All women 18-64,Married 18+,ever_school,54.21004671828119,1.1705585565872236,6194
+Northern Nigeria,All women 18-64,Never married,ever_school,88.60089832605469,1.3648720495301407,2491
+Northern Nigeria,All women 18-64,Married <15,primary_comp,15.496991945169691,1.3370675603138558,1557
+Northern Nigeria,All women 18-64,Married 15-17,primary_comp,24.835129710338162,0.9512626737748433,5898
+Northern Nigeria,All women 18-64,Married 18+,primary_comp,48.69628186465873,1.1885574321489822,6194
+Northern Nigeria,All women 18-64,Never married,primary_comp,85.73594761648945,1.50796190181156,2491
+Northern Nigeria,All women 18-64,Married <15,jss_comp,5.330516220679535,0.7542485341879689,1557
+Northern Nigeria,All women 18-64,Married 15-17,jss_comp,11.586118982326925,0.7076243302397053,5898
+Northern Nigeria,All women 18-64,Married 18+,jss_comp,34.88397379169345,1.1661266437873568,6194
+Northern Nigeria,All women 18-64,Never married,jss_comp,76.68040416571014,1.7179085424392404,2491
+Northern Nigeria,All women 18-64,Married <15,sss_comp,2.8479291657626518,0.570220063444533,1557
+Northern Nigeria,All women 18-64,Married 15-17,sss_comp,7.743114032790801,0.5682133352726891,5898
+Northern Nigeria,All women 18-64,Married 18+,sss_comp,28.950069410901392,1.1433882202657544,6194
+Northern Nigeria,All women 18-64,Never married,sss_comp,57.249607903380685,1.7737682296686659,2491
+Northern Nigeria,All women 18-64,Married <15,tertiary,0.6848564348082692,0.23372709719175827,1557
+Northern Nigeria,All women 18-64,Married 15-17,tertiary,1.4664353713536626,0.20829965936435932,5898
+Northern Nigeria,All women 18-64,Married 18+,tertiary,10.440805383724719,0.7590408098068817,6194
+Northern Nigeria,All women 18-64,Never married,tertiary,20.36852476363731,1.3839252581820352,2491
+Northern Nigeria,All women 18-64,Married <15,formal_grades,1.3476248594116,0.111929449481978,1557
+Northern Nigeria,All women 18-64,Married 15-17,formal_grades,2.332380142023753,0.0916145707948281,5898
+Northern Nigeria,All women 18-64,Married 18+,formal_grades,5.458315664269425,0.15154265067402206,6194
+Northern Nigeria,All women 18-64,Never married,formal_grades,10.248660837038981,0.20510671070685094,2491
+Northern Nigeria,Wage earners,Married <15,ever_school,46.498285024079614,10.51340937161568,42
+Northern Nigeria,Wage earners,Married 15-17,ever_school,55.13694833438972,4.927833155997256,173
+Northern Nigeria,Wage earners,Married 18+,ever_school,91.35099910690835,1.384760406596712,560
+Northern Nigeria,Wage earners,Never married,ever_school,92.3947820453919,2.5451659027418074,157
+Northern Nigeria,Wage earners,Married <15,primary_comp,40.94928691928431,10.459421536422443,42
+Northern Nigeria,Wage earners,Married 15-17,primary_comp,49.51288592320715,4.776212389097196,173
+Northern Nigeria,Wage earners,Married 18+,primary_comp,88.96154498334883,1.6817089875449536,560
+Northern Nigeria,Wage earners,Never married,primary_comp,91.9031376553405,2.5630367693834604,157
+Northern Nigeria,Wage earners,Married <15,jss_comp,31.411059907416,10.392682048927828,42
+Northern Nigeria,Wage earners,Married 15-17,jss_comp,37.716696955476,4.791804792365294,173
+Northern Nigeria,Wage earners,Married 18+,jss_comp,79.38991295311739,2.317694680131599,560
+Northern Nigeria,Wage earners,Never married,jss_comp,84.9316100202755,3.319991626218889,157
+Northern Nigeria,Wage earners,Married <15,sss_comp,31.411059907416,10.392682048927828,42
+Northern Nigeria,Wage earners,Married 15-17,sss_comp,32.50585640095271,4.599735430431038,173
+Northern Nigeria,Wage earners,Married 18+,sss_comp,77.29572121705957,2.4727235834576287,560
+Northern Nigeria,Wage earners,Never married,sss_comp,77.63468647127256,3.8474277138471686,157
+Northern Nigeria,Wage earners,Married <15,tertiary,13.729625996401621,5.608427685507755,42
+Northern Nigeria,Wage earners,Married 15-17,tertiary,25.90999083293321,4.735006522007896,173
+Northern Nigeria,Wage earners,Married 18+,tertiary,56.99031868843159,3.0081270277077983,560
+Northern Nigeria,Wage earners,Never married,tertiary,36.55111791174803,4.537788212463618,157
+Northern Nigeria,Wage earners,Married <15,formal_grades,4.899574546780612,1.3296181735845127,42
+Northern Nigeria,Wage earners,Married 15-17,formal_grades,6.20268073808773,0.647712332950658,173
+Northern Nigeria,Wage earners,Married 18+,formal_grades,12.196661099073813,0.29353097335477185,560
+Northern Nigeria,Wage earners,Never married,formal_grades,11.879528365562347,0.40848848103234936,157

@@ -172,6 +172,25 @@ save_table <- function(tab_call, filepath_base) {
 }
 
 # ==============================================================================
+# SCHOOLING FIX (revision, Dec 2026)
+# years_of_schooling in NLSS_analysis.dta is on a 0-21 scale that counts three
+# nursery years (Primary 1 = 4, Primary 6 = 9, JS3 = 12, SS3 = 15, Bachelors-4yr = 19).
+# Convert to completed formal grades (Primary 1 = 1 ... SS3 = 12, Bachelors-4yr = 16)
+# and rebuild potential experience with the same rule as the .dta:
+#   schooled: age - years - 6 ; no schooling: age - 10 ; floored at 0.
+# ==============================================================================
+exp_rule <- function(age, yrs) ifelse(yrs > 0, pmax(age - yrs - 6, 0), pmax(age - 10, 0))
+chk <- df_stata %>% filter(sex == 2, age >= 18, age <= 64, !is.na(years_of_schooling), !is.na(experience))
+message("Check: .dta experience reproduced by the rule on the old scale: ",
+        round(100 * mean(abs(exp_rule(chk$age, chk$years_of_schooling) - chk$experience) < 0.5), 1), "% of women")
+df_stata <- df_stata %>%
+  mutate(years_of_schooling_raw = years_of_schooling,
+         years_of_schooling = ifelse(years_of_schooling >= 4, years_of_schooling - 3, 0),
+         experience = exp_rule(age, years_of_schooling))
+message("Corrected schooling scale: Primary 6 = 6, JS3 = 9, SS3 = 12, Bachelors-4yr = 16")
+print(table(old = df_stata$years_of_schooling_raw[df_stata$sex == 2], new = df_stata$years_of_schooling[df_stata$sex == 2]))
+
+# ==============================================================================
 # DATA PREPARATION
 # ==============================================================================
 
@@ -1046,3 +1065,4 @@ message("  .html tables  → browser preview")
 message("  .png figures   → embed in paper/slides")
 message("  .RData        → source in Quarto for slides")
 message(strrep("=", 80))
+

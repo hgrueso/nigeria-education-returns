@@ -1,0 +1,400 @@
+
+==============================================================================
+Labels of key variables (check these)
+==============================================================================
+
+-- age_of_marriage : How old was [NAME] when first married or formed loose/informal union? 
+
+-- marital_status : What is [NAME]'s present marital status? 
+1. MARRIED (MONOGAMOUS) 2. MARRIED (POLYGAMOUS) 3. INFORMAL/LOOSE UNION 
+                      1                       2                       3 
+            4. DIVORCED            5. SEPARATED              6. WIDOWED 
+                      4                       5                       6 
+       7. NEVER MARRIED 
+                      7 
+
+-- child_marriage : (no label) 
+
+-- employer_main_job : Who is the employer in [NAME]'s main wage job? 
+                                  1. FEDERAL GOV 
+                                               1 
+                                    2. STATE GOV 
+                                               2 
+                                    3. LOCAL GOV 
+                                               3 
+     5. PRIVATE SECTOR (INCLUDE PAID APPRENTICE) 
+                                               5 
+                                          6. NGO 
+                                               6 
+                                7. CO-OPERATIVES 
+                                               7 
+8. INTERNATIONAL ORGANIZATION/DIPLOMATIC MISSION 
+                                               8 
+                       9. RELIGIOUS ORGANIZATION 
+                                               9 
+                             10. OTHER (SPECIFY) 
+                                              10 
+
+-- activity_main_job : What is [NAME]'s primary activity in [NAME]'s main wage/salaried job? 
+
+-- worked_wage_job_final : (no label) 
+
+-- ever_attended_school : Has [NAME] ever attended any school? 
+1. YES  2. NO 
+     1      2 
+
+-- hgstlvl_i : What is the highest educational level [NAME] completed? 
+                                             None/Quranic/Integrated Quranic 
+                                                                           0 
+                                                                   Nursery 1 
+                                                                           1 
+                                                                   Nursery 2 
+                                                                           2 
+                                            Pre-nursery (incl. Kindergarten) 
+                                                                           3 
+                                                                   Primary 1 
+                                                                           4 
+                                                                   Primary 2 
+                                                                           5 
+                                                                   Primary 3 
+                                                                           6 
+                                                                   Primary 4 
+                                                                           7 
+                                                                   Primary 5 
+                                                                           8 
+                                                                   Primary 6 
+                                                                           9 
+                                                   Junior Secondary 1 (JS 1) 
+                                                                          10 
+                                                  Junior Secondary  2 (JS 2) 
+                                                                          11 
+                                                   Junior Secondary 3 (JS 3) 
+                                                                          12 
+                                                   Senior Secondary 1 (SS 1) 
+                                                                          13 
+                                                   Senior Secondary 2 (SS 2) 
+                                                                          14 
+                                                   Senior Secondary 3 (SS 3) 
+                                                                          15 
+Teacher training/Vocational/NCE/Polytechnic/Adult Education/Bachelors-3years 
+                                                                          18 
+                                                            Bachelors-4years 
+                                                                          19 
+                                  Bachelors-5years/Polytechnic-HigherDiploma 
+                                                                          20 
+                                                    Bachelors-6years/Masters 
+                                                                          21 
+
+-- apprentice_job : During the past 7 days, has [NAME] worked as a trainee or apprenticeship? 
+  1. YES, FORMAL 2. YES, INFORMAL            3. NO 
+               1                2                3 
+
+==============================================================================
+Check: child_marriage in data vs age-at-marriage groups (unweighted)
+==============================================================================
+               
+                    0     1
+  Married <15       0  1654
+  Married 15-17     0  6983
+  Married 18+   13310     0
+  Never married  5541     0
+National: full sample N = 26450; wage earners N = 2387
+Northern Nigeria: full sample N = 16140; wage earners N = 932
+
+==============================================================================
+R1. Age at first marriage, ever-married women 18-64
+==============================================================================
+# A tibble: 20 × 8
+   band  share    se median_age mean_age n_ever_married region           sample 
+   <chr> <dbl> <dbl>      <dbl>    <dbl>          <int> <chr>            <chr>  
+ 1 <15    6.67 0.276         19     19.8          21031 National         All wo…
+ 2 15-17 28.9  0.502         19     19.8          21031 National         All wo…
+ 3 18-20 29.6  0.443         19     19.8          21031 National         All wo…
+ 4 21-24 18.4  0.382         19     19.8          21031 National         All wo…
+ 5 25+   16.4  0.427         19     19.8          21031 National         All wo…
+ 6 <15    1.86 0.367         23     23.1           1822 National         Wage e…
+ 7 15-17 10.1  0.817         23     23.1           1822 National         Wage e…
+ 8 18-20 23.0  1.31          23     23.1           1822 National         Wage e…
+ 9 21-24 25.5  1.34          23     23.1           1822 National         Wage e…
+10 25+   39.5  1.65          23     23.1           1822 National         Wage e…
+11 <15   12.0  0.481         17     17.7          13649 Northern Nigeria All wo…
+12 15-17 44.7  0.667         17     17.7          13649 Northern Nigeria All wo…
+13 18-20 27.6  0.568         17     17.7          13649 Northern Nigeria All wo…
+14 21-24  9.63 0.367         17     17.7          13649 Northern Nigeria All wo…
+15 25+    6.07 0.311         17     17.7          13649 Northern Nigeria All wo…
+16 <15    6.03 1.22          20     20.8            775 Northern Nigeria Wage e…
+17 15-17 22.6  1.91          20     20.8            775 Northern Nigeria Wage e…
+18 18-20 28.4  2.14          20     20.8            775 Northern Nigeria Wage e…
+19 21-24 20.5  2.00          20     20.8            775 Northern Nigeria Wage e…
+20 25+   22.4  1.82          20     20.8            775 Northern Nigeria Wage e…
+# A tibble: 2 × 4
+  region           share_of_child_marriages_before_15    se     n
+  <chr>                                         <dbl> <dbl> <int>
+1 National                                       18.7 0.642  8362
+2 Northern Nigeria                               21.2 0.726  7455
+
+==============================================================================
+R2. Schooling by marriage-age group (all women 18-64)
+==============================================================================
+# A tibble: 8 × 9
+  region  group n_unweighted ever_school primary_comp jss_comp sss_comp tertiary
+  <chr>   <chr>        <int>       <dbl>        <dbl>    <dbl>    <dbl>    <dbl>
+1 Nation… Marr…         1593        21.1         16.4     5.97     3.26    0.839
+2 Nation… Marr…         6769        38.6         32.1    15.7     10.4     1.80 
+3 Nation… Marr…        12669        76.5         70.3    51.3     43.2    15.3  
+4 Nation… Neve…         5419        95.3         93.6    86.2     70.8    24.0  
+5 Northe… Marr…         1557        19.6         15.5     5.33     2.85    0.685
+6 Northe… Marr…         5898        29.9         24.8    11.6      7.74    1.47 
+7 Northe… Marr…         6194        54.2         48.7    34.9     29.0    10.4  
+8 Northe… Neve…         2491        88.6         85.7    76.7     57.2    20.4  
+# ℹ 1 more variable: formal_grades <dbl>
+
+==============================================================================
+R3. Attainment relative to the most a girl could have completed by her marriage age
+==============================================================================
+# A tibble: 8 × 7
+  region           sample     group n_unweighted  none within_bound beyond_bound
+  <chr>            <chr>      <chr>        <int> <dbl>        <dbl>        <dbl>
+1 National         Entry age… Marr…         1593  78.9         14.9         6.19
+2 National         Entry age… Marr…         6769  61.4         27.4        11.2 
+3 National         Entry age… Marr…         1593  78.9         16.7         4.42
+4 National         Entry age… Marr…         6769  61.4         32.2         6.40
+5 Northern Nigeria Entry age… Marr…         1557  80.4         14.0         5.56
+6 Northern Nigeria Entry age… Marr…         5898  70.1         21.6         8.28
+7 Northern Nigeria Entry age… Marr…         1557  80.4         15.7         3.90
+8 Northern Nigeria Entry age… Marr…         5898  70.1         25.0         4.90
+# A tibble: 22 × 7
+   age_mar region      n max_grades_entry6 mean_grades pct_none pct_primary_comp
+     <dbl> <chr>   <int>             <dbl>       <dbl>    <dbl>            <dbl>
+ 1      10 Nation…     1                 4       12         0              100  
+ 2      11 Nation…    12                 5        2.08     83.5             16.5
+ 3      12 Nation…    96                 6        1.39     78.7             15.7
+ 4      13 Nation…   387                 7        1.25     81.4             12.9
+ 5      14 Nation…  1097                 8        1.50     78.3             17.3
+ 6      15 Nation…  2597                 9        2.36     67.6             25.9
+ 7      16 Nation…  2053                10        2.77     64.5             29.4
+ 8      17 Nation…  2119                11        4.16     51.1             42.2
+ 9      18 Nation…  2775                12        5.28     41.0             51.4
+10      19 Nation…  1465                13        6.85     27.6             66.6
+11      20 Nation…  2204                14        6.60     29.4             62.3
+12      10 Northe…     1                 4       12         0              100  
+13      11 Northe…    11                 5        2.24     82.2             17.8
+14      12 Northe…    92                 6        1.28     81.0             14.7
+15      13 Northe…   379                 7        1.09     83.6             12.5
+16      14 Northe…  1074                 8        1.40     79.6             16.2
+17      15 Northe…  2338                 9        1.88     73.8             21.3
+18      16 Northe…  1844                10        2.18     71.4             23.2
+19      17 Northe…  1716                11        3.12     63.4             31.5
+20      18 Northe…  1948                12        3.85     57.6             36.3
+21      19 Northe…   841                13        5.14     46.5             49.4
+22      20 Northe…  1150                14        4.99     48.5             46.5
+
+==============================================================================
+R4. Work status by marriage-age group
+==============================================================================
+Raw labour codes (unweighted counts):
+# A tibble: 13 × 3
+   name    value     n
+   <chr>   <chr> <int>
+ 1 s04aq04 1      6513
+ 2 s04aq04 2     93150
+ 3 s04aq04 <NA>  16657
+ 4 s04aq06 1     33530
+ 5 s04aq06 2     66133
+ 6 s04aq06 <NA>  16657
+ 7 s04aq09 1     18162
+ 8 s04aq09 2     81501
+ 9 s04aq09 <NA>  16657
+10 s04aq11 1       672
+11 s04aq11 2      1906
+12 s04aq11 3     97085
+13 s04aq11 <NA>  16657
+# A tibble: 8 × 8
+  region           group        n_unweighted any_work s_wage s_nfe s_farm s_none
+  <chr>            <chr>               <int>    <dbl>  <dbl> <dbl>  <dbl>  <dbl>
+1 National         Married <15          1593     59.7   2.82  43.1   13.8   40.3
+2 National         Married 15-…         6769     64.3   3.57  40.4   20.0   35.7
+3 National         Married 18+         12669     76.8  14.0   41.4   20.6   23.2
+4 National         Never marri…         5419     51.2  12.3   12.7   16.2   48.8
+5 Northern Nigeria Married <15          1557     58.9   2.80  42.8   13.3   41.1
+6 Northern Nigeria Married 15-…         5898     60.5   2.82  40.1   17.4   39.5
+7 Northern Nigeria Married 18+          6194     65.3   9.34  31.6   23.8   34.7
+8 Northern Nigeria Never marri…         2491     45.9   6.09  10.9   23.4   54.1
+# A tibble: 32 × 7
+   region           outcome  weights        term    estimate_pp se_pp        p
+   <chr>            <chr>    <chr>          <chr>         <dbl> <dbl>    <dbl>
+ 1 National         any_work Survey weights cm_lt15      0.762  1.61  6.36e- 1
+ 2 National         any_work Survey weights cm_1517      1.48   0.933 1.14e- 1
+ 3 National         any_work Unweighted     cm_lt15     -0.730  1.24  5.57e- 1
+ 4 National         any_work Unweighted     cm_1517      0.651  0.718 3.65e- 1
+ 5 National         s_wage   Survey weights cm_lt15     -0.0240 0.713 9.73e- 1
+ 6 National         s_wage   Survey weights cm_1517     -0.700  0.472 1.38e- 1
+ 7 National         s_wage   Unweighted     cm_lt15     -0.195  0.782 8.03e- 1
+ 8 National         s_wage   Unweighted     cm_1517     -0.521  0.452 2.49e- 1
+ 9 National         s_nfe    Survey weights cm_lt15      5.71   1.83  1.85e- 3
+10 National         s_nfe    Survey weights cm_1517      4.58   1.02  7.94e- 6
+11 National         s_nfe    Unweighted     cm_lt15      5.85   1.27  4.02e- 6
+12 National         s_nfe    Unweighted     cm_1517      4.64   0.733 2.47e-10
+13 National         s_farm   Survey weights cm_lt15     -4.99   1.29  1.15e- 4
+14 National         s_farm   Survey weights cm_1517     -1.96   0.820 1.70e- 2
+15 National         s_farm   Unweighted     cm_lt15     -6.46   1.13  1.05e- 8
+16 National         s_farm   Unweighted     cm_1517     -3.10   0.652 2.04e- 6
+17 Northern Nigeria any_work Survey weights cm_lt15      1.23   1.69  4.68e- 1
+18 Northern Nigeria any_work Survey weights cm_1517      1.44   1.15  2.11e- 1
+19 Northern Nigeria any_work Unweighted     cm_lt15     -0.408  1.34  7.61e- 1
+20 Northern Nigeria any_work Unweighted     cm_1517      0.466  0.852 5.84e- 1
+21 Northern Nigeria s_wage   Survey weights cm_lt15      0.482  0.726 5.07e- 1
+22 Northern Nigeria s_wage   Survey weights cm_1517     -0.314  0.455 4.91e- 1
+23 Northern Nigeria s_wage   Unweighted     cm_lt15      0.222  0.660 7.36e- 1
+24 Northern Nigeria s_wage   Unweighted     cm_1517     -0.199  0.419 6.34e- 1
+25 Northern Nigeria s_nfe    Survey weights cm_lt15      5.96   1.87  1.51e- 3
+26 Northern Nigeria s_nfe    Survey weights cm_1517      5.64   1.16  1.45e- 6
+27 Northern Nigeria s_nfe    Unweighted     cm_lt15      5.75   1.29  8.33e- 6
+28 Northern Nigeria s_nfe    Unweighted     cm_1517      5.18   0.820 2.68e-10
+29 Northern Nigeria s_farm   Survey weights cm_lt15     -4.79   1.34  3.52e- 4
+30 Northern Nigeria s_farm   Survey weights cm_1517     -3.28   0.905 3.08e- 4
+31 Northern Nigeria s_farm   Unweighted     cm_lt15     -6.18   1.17  1.28e- 7
+32 Northern Nigeria s_farm   Unweighted     cm_1517     -4.12   0.743 2.93e- 8
+
+==============================================================================
+R5. Employer type of wage earners
+==============================================================================
+Employer code source check (unweighted):
+National 
+
+   1    2    3    5    6    7    8    9   10 
+ 193  468  237 1396   15    3    3   54   18 
+Northern Nigeria 
+
+  1   2   3   5   6   7   8   9  10 
+ 86 187 152 463  10   3   2  21   8 
+# A tibble: 12 × 6
+   region           cm             employer pct_all pct_of_reported n_unweighted
+   <chr>            <chr>          <fct>      <dbl>           <dbl>        <int>
+ 1 National         Married befor… Governm…   29.7            29.7            80
+ 2 National         Married befor… Private…   65.9            65.9           190
+ 3 National         Married befor… NGO, co…    4.38            4.38            9
+ 4 National         Not married b… Governm…   34.4            34.4           818
+ 5 National         Not married b… Private…   62.0            62.0          1206
+ 6 National         Not married b… NGO, co…    3.58            3.58           84
+ 7 Northern Nigeria Married befor… Governm…   30.5            30.5            62
+ 8 Northern Nigeria Married befor… Private…   65.8            65.8           148
+ 9 Northern Nigeria Married befor… NGO, co…    3.68            3.68            5
+10 Northern Nigeria Not married b… Governm…   48.8            48.8           363
+11 Northern Nigeria Not married b… Private…   45.8            45.8           315
+12 Northern Nigeria Not married b… NGO, co…    5.38            5.38           39
+
+==============================================================================
+R6. Child-marriage coefficient, baseline vs. job controls
+==============================================================================
+# A tibble: 8 × 8
+  region           spec                 beta     se     p pct_effect     n    r2
+  <chr>            <chr>               <dbl>  <dbl> <dbl>      <dbl> <int> <dbl>
+1 National         Baseline (paper,… -0.0756 0.0841 0.369      -7.28  2387 0.479
+2 National         + employer type   -0.0615 0.0805 0.444      -5.97  2387 0.524
+3 National         Baseline, employ… -0.0756 0.0841 0.369      -7.28  2387 0.479
+4 National         + employer type,… -0.0615 0.0805 0.444      -5.97  2387 0.524
+5 Northern Nigeria Baseline (paper,… -0.143  0.0960 0.138     -13.3    932 0.603
+6 Northern Nigeria + employer type   -0.123  0.0929 0.187     -11.6    932 0.629
+7 Northern Nigeria Baseline, employ… -0.143  0.0960 0.138     -13.3    932 0.603
+8 Northern Nigeria + employer type,… -0.123  0.0929 0.187     -11.6    932 0.629
+
+==============================================================================
+R7. Child marriage and Pr(wage employment): probit vs logit vs LPM
+==============================================================================
+# A tibble: 6 × 8
+  region           model ame_pp se_pp       p baseline_pct pct_of_baseline     n
+  <chr>            <chr>  <dbl> <dbl>   <dbl>        <dbl>           <dbl> <int>
+1 National         Prob… -1.64  0.473 5.06e-4         9.09          -18.1  26450
+2 National         Logit -1.77  0.501 4.01e-4         9.09          -19.5  26450
+3 National         LPM   -0.475 0.440 2.80e-1         9.09           -5.23 26450
+4 Northern Nigeria Prob… -0.861 0.416 3.86e-2         5.84          -14.8  16140
+5 Northern Nigeria Logit -0.844 0.434 5.18e-2         5.84          -14.5  16140
+6 Northern Nigeria LPM   -0.129 0.406 7.51e-1         5.84           -2.21 16140
+
+==============================================================================
+R8. Occupational group of wage earners
+==============================================================================
+Occupation major group by child marriage status (unweighted counts):
+National 
+   
+    Married before 18 Not married before 18
+  1                18                   220
+  2                60                   883
+  3                14                   219
+  4                 2                    38
+  5                18                   235
+  6                 4                     8
+  7                 9                    50
+  8                 7                    15
+  9               147                   440
+Northern Nigeria 
+   
+    Married before 18 Not married before 18
+  1                15                    78
+  2                42                   306
+  3                12                    87
+  4                 0                    11
+  5                10                    53
+  6                 4                     2
+  7                 5                    15
+  8                 7                     3
+  9               120                   162
+# A tibble: 28 × 5
+   region           cm                    occupation            pct n_unweighted
+   <chr>            <chr>                 <fct>               <dbl>        <int>
+ 1 National         Married before 18     Managers and senio…  6.21           18
+ 2 National         Married before 18     Professionals       22.9            60
+ 3 National         Married before 18     Technicians and as…  5.91           14
+ 4 National         Married before 18     Clerical, service …  9.68           20
+ 5 National         Married before 18     Agricultural, craf…  5.85           20
+ 6 National         Married before 18     Elementary occupat… 49.4           147
+ 7 National         Married before 18     Not reported         0               0
+ 8 National         Not married before 18 Managers and senio… 11.6           220
+ 9 National         Not married before 18 Professionals       40.2           883
+10 National         Not married before 18 Technicians and as… 11.5           219
+11 National         Not married before 18 Clerical, service … 14.4           273
+12 National         Not married before 18 Agricultural, craf…  3.29           73
+13 National         Not married before 18 Elementary occupat… 19.1           440
+14 National         Not married before 18 Not reported         0               0
+15 Northern Nigeria Married before 18     Managers and senio…  7.41           15
+16 Northern Nigeria Married before 18     Professionals       19.9            42
+17 Northern Nigeria Married before 18     Technicians and as…  7.69           12
+18 Northern Nigeria Married before 18     Clerical, service …  5.94           10
+19 Northern Nigeria Married before 18     Agricultural, craf…  6.85           16
+20 Northern Nigeria Married before 18     Elementary occupat… 52.2           120
+21 Northern Nigeria Married before 18     Not reported         0               0
+22 Northern Nigeria Not married before 18 Managers and senio…  9.89           78
+23 Northern Nigeria Not married before 18 Professionals       41.9           306
+24 Northern Nigeria Not married before 18 Technicians and as… 12.9            87
+25 Northern Nigeria Not married before 18 Clerical, service …  9.41           64
+26 Northern Nigeria Not married before 18 Agricultural, craf…  3.45           20
+27 Northern Nigeria Not married before 18 Elementary occupat… 22.4           162
+28 Northern Nigeria Not married before 18 Not reported         0               0
+# A tibble: 6 × 8
+  region           spec                 beta     se     p pct_effect     n    r2
+  <chr>            <chr>               <dbl>  <dbl> <dbl>      <dbl> <int> <dbl>
+1 National         Baseline (paper,… -0.0756 0.0841 0.369      -7.28  2387 0.479
+2 National         + occupational g… -0.0512 0.0830 0.537      -4.99  2387 0.495
+3 National         + occupational g… -0.0438 0.0798 0.583      -4.28  2387 0.534
+4 Northern Nigeria Baseline (paper,… -0.143  0.0960 0.138     -13.3    932 0.603
+5 Northern Nigeria + occupational g… -0.142  0.0946 0.134     -13.2    932 0.617
+6 Northern Nigeria + occupational g… -0.123  0.0921 0.180     -11.6    932 0.638
+
+==============================================================================
+DONE. Files in outputs/referee/
+==============================================================================
+ [1] "Figure_A7_Age_at_First_Marriage.png"           
+ [2] "R1_age_at_first_marriage.csv"                  
+ [3] "R1b_share_child_marriages_before15.csv"        
+ [4] "R2_schooling_by_marriage_age.csv"              
+ [5] "R3_grade_for_age_bound.csv"                    
+ [6] "R3b_attainment_by_single_year_marriage_age.csv"
+ [7] "R4_work_status_by_marriage_age.csv"            
+ [8] "R4b_work_status_adjusted_gaps.csv"             
+ [9] "R5_job_type_wage_earners.csv"                  
+[10] "R6_penalty_with_job_controls.csv"              
+[11] "R7_participation_probit_logit_lpm.csv"         
+[12] "R8_occupation_wage_earners.csv"                
+[13] "R8b_penalty_with_occupation.csv"               
+[14] "referee_log.txt"                               

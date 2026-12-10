@@ -1,0 +1,25 @@
+region,sample,group,variable,estimate,se,n_unweighted
+National,Entry age 6,Married <15,none,78.8689596440313,1.453467594966592,1593
+National,Entry age 6,Married 15-17,none,61.42967278778813,0.9359439699096752,6769
+National,Entry age 6,Married <15,within_bound,14.94417216104075,1.1821095142549283,1593
+National,Entry age 6,Married 15-17,within_bound,27.374043861150334,0.7783157348029709,6769
+National,Entry age 6,Married <15,beyond_bound,6.186868194927878,0.8004775816757839,1593
+National,Entry age 6,Married 15-17,beyond_bound,11.19628335106137,0.5852393837610775,6769
+National,Entry age 5,Married <15,none,78.8689596440313,1.453467594966592,1593
+National,Entry age 5,Married 15-17,none,61.42967278778813,0.9359439699096752,6769
+National,Entry age 5,Married <15,within_bound,16.7137641407206,1.2839910277810107,1593
+National,Entry age 5,Married 15-17,within_bound,32.17393600371749,0.8493302997914981,6769
+National,Entry age 5,Married <15,beyond_bound,4.417276215248029,0.6857778805015148,1593
+National,Entry age 5,Married 15-17,beyond_bound,6.396391208494184,0.4430118793757278,6769
+Northern Nigeria,Entry age 6,Married <15,none,80.40502869572883,1.4476525230500363,1557
+Northern Nigeria,Entry age 6,Married 15-17,none,70.07866246338779,0.9855897578629541,5898
+Northern Nigeria,Entry age 6,Married <15,within_bound,14.038393989430146,1.179977419973586,1557
+Northern Nigeria,Entry age 6,Married 15-17,within_bound,21.641644790339193,0.7988654399355255,5898
+Northern Nigeria,Entry age 6,Married <15,beyond_bound,5.556577314841094,0.78186006034963,1557
+Northern Nigeria,Entry age 6,Married 15-17,beyond_bound,8.279692746272636,0.5941563557676186,5898
+Northern Nigeria,Entry age 5,Married <15,none,80.40502869572883,1.4476525230500363,1557
+Northern Nigeria,Entry age 5,Married 15-17,none,70.07866246338779,0.9855897578629541,5898
+Northern Nigeria,Entry age 5,Married <15,within_bound,15.69301189577534,1.2849218021091366,1557
+Northern Nigeria,Entry age 5,Married 15-17,within_bound,25.019183683233827,0.8792116446323041,5898
+Northern Nigeria,Entry age 5,Married <15,beyond_bound,3.901959408495902,0.6643385033222842,1557
+Northern Nigeria,Entry age 5,Married 15-17,beyond_bound,4.902153853377998,0.44948358994607507,5898
