@@ -191,12 +191,12 @@ state fixed effects, Heckman selection correction, and causal forests.
 
 Each additional year of schooling raises wages by **\~15\%** in both samples, with **convex** returns.
 Child marriage (before 18) is associated with a
-**`r sprintf("%.1f", abs(coef(nat$models_quad[["+ Interaction"]])[["child_marriage"]]) * 100)`\% wage penalty** nationally (12\% prevalence) and
-**`r sprintf("%.1f", abs(coef(nth$models_quad[["+ Interaction"]])[["child_marriage"]]) * 100)`\%** in Northern Nigeria (23\% prevalence).
+**`r sprintf("%.1f", abs(coef(nat$models_quad[["+ State FE"]])[["child_marriage"]]) * 100)`\% wage penalty** nationally (12\% prevalence) and
+**`r sprintf("%.1f", abs(coef(nth$models_quad[["+ State FE"]])[["child_marriage"]]) * 100)`\%** in Northern Nigeria (23\% prevalence).
 
-Nationally, the interaction is **significant** (p<0.001): child marriage
-reduces both wage levels *and* returns to education. In Northern Nigeria, child marriage
-operates as a **pure level shift** (interaction p=0.459).
+In both samples child marriage operates mainly as a **level shift**: the interaction
+with schooling is not statistically significant at the 5\% level (p=0.057 nationally;
+p=0.182 in Northern Nigeria).
 
 ## Main Results
 
@@ -206,19 +206,19 @@ operates as a **pure level shift** (interaction p=0.459).
 ::: {.column width="50%"}
 ### Whole Country (12\% prevalence)
 
-- **Significant interaction** (p < 0.001)
-- Child marriage = level shift + reduces returns
-- Returns: 7--9\% (married) vs 4--14\% (unmarried)
+- Wage penalty: \~8\% (OLS + state FE)
+- Interaction not significant at 5\% (p = 0.057)
+- Returns: 9--12\% (married) vs 7--15\% (unmarried)
 - Variable importance: 6.8\%
 :::
 
 ::: {.column width="50%"}
 ### Northern Nigeria (23\% prevalence)
 
-- **No interaction** (p = 0.459)
-- Child marriage = pure level shift
-- Returns stay \~15\% regardless of marriage age
-- Variable importance: only 4.9\%
+- Wage penalty: \~14\% (OLS + state FE)
+- **No interaction** (p = 0.182)
+- Returns: 11--13\% (married) vs 9--14\% (unmarried)
+- Variable importance: 5.5\%
 :::
 ::::::
 
@@ -227,10 +227,10 @@ operates as a **pure level shift** (interaction p=0.459).
 \small
 
 1. Each year of schooling raises wages by \~15\%, and child marriage lowers wage
-   levels by \~15\%. In Northern Nigeria, these effects are **additive**: policies
-   must scale up schooling and delay marriage in parallel.
+   levels by \~8\% nationally and \~14\% in Northern Nigeria. These effects are
+   **additive**: policies must scale up schooling and delay marriage in parallel.
 
-2. Northern Nigeria's child marriage prevalence (23\%) and wage penalty (\~15\%)
+2. Northern Nigeria's child marriage prevalence (23\%) and wage penalty (\~14\%)
    are roughly **double** the national averages.
 
 3. In high-prevalence settings, the penalty likely reflects broad social
